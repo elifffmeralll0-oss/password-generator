@@ -18,3 +18,11 @@ Python ve CustomTkinter kullanılarak geliştirilmiş, modern arayüzlü ve yere
    `pip install customtkinter pyperclip`
 2. Uygulamayı başlatın:
    `python main.py`
+   
+## 📸 Uygulama Görünümü
+
+### 🌙 Koyu Mod (Dark Mode)
+![Koyu Mod](screenshot.png.png)
+
+### ☀️ Açık Mod (Light Mode)
+![Açık Mod](screenshot-light.png.png)
